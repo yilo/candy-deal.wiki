@@ -28,5 +28,26 @@ setup EC2
    sudo add-apt-repository -y ppa:webupd8team/java
    sudo apt-get update
    sudo apt-get -y install oracle-java8-installer
+- install ruby
+  \curl -L https://get.rvm.io | bash -s stable
+  gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+  source ~/.rvm/scripts/rvm
+  rvm rubygems current
 
+- install gem & compass
+  gem install compass
+
+- install bower
+  npm install bower
+- add bower.json
+  
+- install gulp
+  npm install gulp --save-dev
+- install gulp plugins
+gulp-ruby-sass gulp-autoprefixer gulp-minify-css gulp-jshint gulp-concat gulp-uglify gulp-imagemin gulp-clean gulp-notify gulp-rename gulp-livereload gulp-cache --save-dev
+
+
+
+  
+  
    
